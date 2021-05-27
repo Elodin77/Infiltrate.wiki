@@ -5,6 +5,7 @@
 # Existing Roles
 ### Infiltrators (Alive)
 * **Infiltrator**: Murder someone.
+* **Spy**: Reveal someone's role to all infiltrators.
 
 ### Infiltrators (Dead)
 * **Spectre**: Kill someone who targeted you while you were alive. 
@@ -13,6 +14,7 @@
 
 ### Citizens (Alive)
 * **Citizen**: Lynch someone.
+* **Psychic**: Identify someone's role.
 * **Exorcist**: Change the role of someone dead.
 
 ### Citizens (Dead)
@@ -24,11 +26,9 @@
 
 ***
 # Coming Soon
-* **Psychic**: Identify someone's role.
-* **Fake Psychic**: Thinks they are a Psychic. Given random roles as a result of investigation.
 * **Guard**: Can choose someone to protect for one turn, but not the same person twice in a row.
-* **Spy**: Identify someone's role, all infiltrators are told the result.
-* **Agent**: Identify if someone is a Psychic or not.
+* **Blind Spy**: Reveal someone's role to all infiltrators except yourself.
+* **Agent**: Identify if someone is a normal citizen or not.
 * **Silencer**: Mute someone for one turn. 
 * **Soul Stealer**
 * **Shadow**
