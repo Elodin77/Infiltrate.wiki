@@ -1,4 +1,3 @@
-# Overview
 Infiltrate (the game) is based of Mafia/Werewolf (but made to be better). It is a party game recommended for 5+ players.
 
 The differences this game has to Mafia/Werewolf include:
