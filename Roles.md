@@ -1,32 +1,34 @@
-The word "someone" is a target which the player can specify.
+**Notes:** 
+* All abilities of roles have a percentage chance of success thus are not guaranteed. 
+* Dead players CANNOT speak unless explicitly stated.
+
 # Existing Roles
 ### Infiltrators (Alive)
-* **Infiltrator**: Chance to murder someone.
+* **Infiltrator**: Murder someone.
 
 ### Infiltrators (Dead)
-* **Spectre**: Chance to decrease the number of turns until someone's next turn.
-* **Phantom**: Chance to randomly change the target of some citizen.
-* **Wraith**: Chance to scramble selections of everyone targeting some infiltrator.
+* **Spectre**: Kill someone who targeted you while you were alive. 
+* **Phantom**: Randomly change the target of some citizen. 
+* **Wraith**: Scramble selections of everyone targeting some infiltrator.
 
 ### Citizens (Alive)
-* **Citizen**: Chance to lynch someone.
-* **Exorcist**: Chance to change the role of someone dead.
+* **Citizen**: Lynch someone.
+* **Exorcist**: Change the role of someone dead.
 
 ### Citizens (Dead)
-* **Apparition**: Chance to decrease number of turns until some dead person's next turn.
-* **Ghost**: Chance to reveal someone's role to a random person.
-* **Poltergeist**: Chance to shuffle someone's turn to a random later point.
-* **Undead**: Can speak. Chance to lynch someone.
+* **Apparition**: Decrease number of turns until some dead person's next turn.
+* **Ghost**: Reveal someone's role to a random person.
+* **Poltergeist**: Shuffle someone's turn to a random later point.
+* **Undead**: Lynch someone. Can speak. 
 
 
 ***
 # Coming Soon
-* **Psychic**: Chance to identify someone's role.
+* **Psychic**: Identify someone's role.
 * **Fake Psychic**: Thinks they are a Psychic. Given random roles as a result of investigation.
 * **Guard**: Can choose someone to protect for one turn, but not the same person twice in a row.
-* **Spy**: Chance to identify someone's role, all infiltrators are told the result.
-* **Agent**: Chance to identify if someone is a Psychic or not.
-* **Silencer**: Chance to mute someone for one turn. 
-* **Vengeful Spirit**: Chance to kill someone who targeted them whilst they were alive.
+* **Spy**: Identify someone's role, all infiltrators are told the result.
+* **Agent**: Identify if someone is a Psychic or not.
+* **Silencer**: Mute someone for one turn. 
 * **Soul Stealer**
 * **Shadow**
