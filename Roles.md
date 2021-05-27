@@ -1,4 +1,4 @@
-The word "someone" is the target which the player can specify.
+The word "someone" is a target which the player can specify.
 # Existing Roles
 ### Infiltrators (Alive)
 * **Infiltrator**: Chance to murder someone.
