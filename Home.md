@@ -13,8 +13,7 @@ Both the infiltrators and citizens have their own specific roles or classes. If 
 
 All players can engage in discussion constantly unless you are dead, with the exception of some dead-player roles which allow you to keep talking. 
 
-
-
+If necessary, someone on the CITIZENS team will switch to an ordinary citizen in order to help make sure all the citizens survive. Similarly, someone on the INFILTRATORS team may switch to an ordinary infiltrator to make sure they can successfully eliminate the citizens. 
 
 
 
