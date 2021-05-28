@@ -8,7 +8,7 @@
 * **Spy**: Reveal someone's role to all infiltrators.
 
 ### Infiltrators (Dead)
-* **Spectre**: Kill someone who targeted you while you were alive. 
+* **Spectre**: Kill someone who targeted you in the past. 
 * **Phantom**: Randomly change the target of some citizen. 
 * **Wraith**: Scramble selections of everyone targeting some infiltrator.
 
