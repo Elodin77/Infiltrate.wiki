@@ -1,0 +1,2 @@
+### Public Voting
+All Citizens must announce truthfully who they are voting for or if they are not voting for anybody. Any other roles can announce anybody they want to pretend to be a citizen or announce that they are not voting.
