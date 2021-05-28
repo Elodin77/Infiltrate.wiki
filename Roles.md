@@ -10,8 +10,8 @@
 * **Silencer**: Mute someone for one turn. 
 
 ### Infiltrators (Dead)
-* **Spectre**: Kill someone who targeted you in the past. 
 * **Wraith**: Scramble selections of everyone targeting some infiltrator.
+* **Spectre**: Kill someone who targeted you in the past. 
 * **Phantom**: Randomly change the target of some citizen. 
 
 ### Citizens (Alive)
