@@ -6,8 +6,8 @@
 ### Infiltrators (Alive)
 * **Infiltrator**: Murder someone.
 * **Spy**: Reveal someone's role to all infiltrators.
-* **Silencer**: Mute someone for one turn. 
 * **Blind Spy**: Reveal someone's role to all infiltrators except yourself.
+* **Silencer**: Mute someone for one turn. 
 
 ### Infiltrators (Dead)
 * **Spectre**: Kill someone who targeted you in the past. 
