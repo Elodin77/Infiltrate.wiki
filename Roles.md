@@ -19,7 +19,7 @@
 * **Exorcist**: Identify a dead player's role.
 
 ### Citizens (Dead)
-* **Undead**: Lynch someone (vote is added to citizens vote). Can speak, but all speech must be grammatically incorrect. 
+* **Undead**: Same as citizen. Can speak, but all speech must be grammatically incorrect. 
 * **Ghost**: Reveal someone's role to a random citizen.
 * **Poltergeist**: 
 
