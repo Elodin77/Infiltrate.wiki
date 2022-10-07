@@ -1,5 +1,5 @@
 **Notes:** 
-* All abilities of roles have a percentage chance of success thus are not guaranteed. 
+* Every action takes one cycle to determine the result, so that every player who can vote on an action will vote.
 * Dead players CANNOT speak unless explicitly stated.
 
 # Existing Roles
