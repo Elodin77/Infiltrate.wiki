@@ -1,6 +1,6 @@
 **Notes:** 
 * Every action has a 100% chance of success and will happen immediately, except for citizens and infiltrators who use a majority wins voting system. Every time somebody is voted for by either, their votes will accumulate for one cycle, if majority voted for them at the end of one cycle, they will be selected.
-* Dead men tell no tales. Unless explicitly stated.
+* The dead tell no tales. Unless explicitly stated.
 
 # Existing Roles
 ### Infiltrators (Alive)
