@@ -22,8 +22,6 @@
 ### Citizens (Dead)
 * **Undead**: Lynch someone. Can speak. 
 * **Ghost**: Reveal someone's role to a random citizen.
-* **Poltergeist**: Shuffle someone's turn to a random later point.
-* **Apparition**: Decrease number of turns until some dead person's next turn.
 
 
 ***
