@@ -15,8 +15,8 @@
 
 ### Citizens (Alive)
 * **Citizen**: Lynch someone.
-* **Psychic**: Identify someone's role.
-* **Exorcist**: Change the role of someone dead.
+* **Psychic**: Identify a living player's role.
+* **Exorcist**: Identify a dead player's role.
 
 ### Citizens (Dead)
 * **Undead**: Lynch someone. Can speak, but all speech must be grammatically incorrect. 
