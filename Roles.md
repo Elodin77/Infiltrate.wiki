@@ -12,7 +12,7 @@
 ### Infiltrators (Dead)
 * **Wraith**: Scramble selections of half of those (rounded down) targeting a specific infiltrator.
 * **Spectre**: Kill someone who targeted you in the past. 
-* **Phantom**: Randomly change the target of some citizen. 
+* **Phantom**: Randomly change the target of a specific citizen. 
 
 ### Citizens (Alive)
 * **Citizen**: Lynch someone.
