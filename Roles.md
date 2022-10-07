@@ -1,10 +1,10 @@
 **Notes:** 
-* Every action takes one cycle to determine the result, so that every player who can vote on an action will vote.
+* Every action has a 100% chance of success and will happen immediately, except for Citizens and Infiltrators who use a majority wins voting system. Everytime somebody is voted for by either, their votes will accumulate for one cycle, if majority voted for them at the end of one cycle, they will be selected.
 * Dead players CANNOT speak unless explicitly stated.
 
 # Existing Roles
 ### Infiltrators (Alive)
-* **Infiltrator**: Murder someone.
+* **Infiltrator**: Murder someone. Can see other regular Infiltrators votes. 
 * **Spy**: Reveal someone's role to all infiltrators.
 * **Blind Spy**: Reveal someone's role to all infiltrators except yourself.
 * **Silencer**: Mute someone for one turn. 
@@ -21,7 +21,7 @@
 
 ### Citizens (Dead)
 * **Undead**: Lynch someone. Can speak. 
-* **Ghost**: Reveal someone's role to a random person.
+* **Ghost**: Reveal someone's role to a random citizen.
 * **Poltergeist**: Shuffle someone's turn to a random later point.
 * **Apparition**: Decrease number of turns until some dead person's next turn.
 
