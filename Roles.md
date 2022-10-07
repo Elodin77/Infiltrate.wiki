@@ -6,8 +6,7 @@
 ### Infiltrators (Alive)
 * **Infiltrator**: Murder someone. Can see other infiltrators votes. 
 * **Spy**: Reveal someone's role to all infiltrators.
-* **Blind Spy**: Reveal someone's role to all infiltrators except yourself.
-* **Silencer**: Mute someone for one turn. 
+* **Blackmailer**: Mute someone for one turn. 
 
 ### Infiltrators (Dead)
 * **Wraith**: Scramble selections of half of those (rounded down) targeting a specific infiltrator.
