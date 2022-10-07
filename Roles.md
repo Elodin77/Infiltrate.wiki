@@ -1,5 +1,5 @@
 **Notes:** 
-* Every action has a 100% chance of success and will happen immediately, except for citizens and infiltrators who use a majority wins voting system. Every cycle, whoever has the most votes will be murdered (for infiltrators) or lynched (for citizens).
+* Every action has a 100% chance of success and will happen immediately, except for citizens and infiltrators who use a majority wins voting system. At the end of every cycle, whoever has the most votes will be murdered (for infiltrators) or lynched (for citizens).
 * The dead tell no tales. Unless explicitly stated.
 
 # Existing Roles
