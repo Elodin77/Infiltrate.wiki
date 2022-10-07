@@ -1,5 +1,5 @@
 **Notes:** 
-* Every action has a 100% chance of success and will happen immediately, except for Citizens and Infiltrators who use a majority wins voting system. Everytime somebody is voted for by either, their votes will accumulate for one cycle, if majority voted for them at the end of one cycle, they will be selected.
+* Every action has a 100% chance of success and will happen immediately, except for Citizens and Infiltrators who use a majority wins voting system. Every time somebody is voted for by either, their votes will accumulate for one cycle, if majority voted for them at the end of one cycle, they will be selected.
 * Dead players CANNOT speak unless explicitly stated.
 
 # Existing Roles
