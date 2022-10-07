@@ -1,10 +1,10 @@
 **Notes:** 
-* Every action has a 100% chance of success and will happen immediately, except for Citizens and Infiltrators who use a majority wins voting system. Every time somebody is voted for by either, their votes will accumulate for one cycle, if majority voted for them at the end of one cycle, they will be selected.
+* Every action has a 100% chance of success and will happen immediately, except for citizens and infiltrators who use a majority wins voting system. Every time somebody is voted for by either, their votes will accumulate for one cycle, if majority voted for them at the end of one cycle, they will be selected.
 * Dead players CANNOT speak unless explicitly stated.
 
 # Existing Roles
 ### Infiltrators (Alive)
-* **Infiltrator**: Murder someone. Can see other regular Infiltrators votes. 
+* **Infiltrator**: Murder someone. Can see other infiltrators votes. 
 * **Spy**: Reveal someone's role to all infiltrators.
 * **Blind Spy**: Reveal someone's role to all infiltrators except yourself.
 * **Silencer**: Mute someone for one turn. 
