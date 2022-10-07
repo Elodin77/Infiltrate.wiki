@@ -20,9 +20,9 @@
 * **Exorcist**: Change the role of someone dead.
 
 ### Citizens (Dead)
-* **Undead**: Lynch someone. Can speak. 
+* **Undead**: Lynch someone. Can speak, but all speech must be grammatically incorrect. 
 * **Ghost**: Reveal someone's role to a random citizen.
-
+* **Poltergeist**: 
 
 ***
 # Coming Soon
